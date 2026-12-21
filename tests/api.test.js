@@ -88,7 +88,7 @@ test('one product comes back with related pieces from its category', async () =>
   const response = await get('/api/products/sakina-bath-towel-set');
   assert.equal(response.status, 200);
   const { product, related } = await response.json();
-  assert.equal(product.name, 'Sakina Bath Towel Set');
+  assert.equal(product.name, 'طقم فوط سكينة');
   assert.ok(related.length > 0);
   assert.ok(related.every((item) => item.category_slug === 'towels'));
   assert.ok(related.every((item) => item.slug !== product.slug));

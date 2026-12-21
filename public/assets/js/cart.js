@@ -20,6 +20,7 @@
   var demoNote = root.querySelector('[data-demo-note]');
 
   var settings = { shipping: 75, freeShippingOver: 2500 };
+  var catalog = new Map();
   var apiReady = null;
 
   var subtotalNode = root.querySelector('[data-summary-subtotal]');
@@ -27,12 +28,23 @@
   var totalNode = root.querySelector('[data-summary-total]');
   var shippingNote = root.querySelector('[data-shipping-note]');
 
-  fetch('/data/catalog.json')
+  // The catalogue URL carries the build version, so a rename or a price change
+  // reaches carts in browsers that already cached the older catalogue file.
+  var assetVersion = (function () {
+    var script = document.querySelector('script[src*="?v="]');
+    var match = script && /[?&]v=([^&]+)/.exec(script.src);
+    return match ? match[1] : 'live';
+  })();
+
+  fetch('/data/catalog.json?v=' + assetVersion)
     .then(function (response) { return response.ok ? response.json() : null; })
     .then(function (data) {
       if (data && data.store) {
         settings.shipping = data.store.shipping;
         settings.freeShippingOver = data.store.freeShippingOver;
+      }
+      if (data && data.products) {
+        data.products.forEach(function (product) { catalog.set(product.slug, product); });
       }
     })
     .catch(function () { /* keep the defaults */ })
@@ -49,12 +61,19 @@
   }
 
   function lineMarkup(item) {
+    // The catalogue is the authority for the name, the price and the photo, so a
+    // cart saved before a rename or a price change still shows the current piece.
+    var product = catalog.get(item.slug);
+    var name = product ? product.name : item.name;
+    var price = product ? product.price : item.price;
+    var image = product ? '/assets/img/products/' + product.slug + '.webp' : item.image || '/assets/img/hero-home.webp';
+
     return (
       '<article class="cart-line" data-slug="' + item.slug + '" data-size="' + (item.size || '') + '">' +
-        '<img src="' + (item.image || '/assets/img/hero-home.webp') + '" alt="" width="96" height="120" loading="lazy">' +
+        '<img src="' + image + '" alt="" width="96" height="120" loading="lazy">' +
         '<div>' +
-          '<h3>' + item.name + '</h3>' +
-          '<p class="cart-meta">' + (item.size ? 'Size: ' + item.size + ' &middot; ' : '') + Store.money(item.price) + ' each</p>' +
+          '<h3 dir="auto">' + name + '</h3>' +
+          '<p class="cart-meta">' + (item.size ? 'Size: ' + item.size + ' &middot; ' : '') + Store.money(price) + ' each</p>' +
         '</div>' +
         '<div class="cart-line__right">' +
           '<div class="qty">' +
@@ -62,7 +81,7 @@
             '<input type="number" value="' + item.qty + '" min="1" max="20" data-line-qty aria-label="Quantity">' +
             '<button type="button" data-line-up aria-label="One more">+</button>' +
           '</div>' +
-          '<span class="cart-line__price">' + Store.money(item.price * item.qty) + '</span>' +
+          '<span class="cart-line__price">' + Store.money(price * item.qty) + '</span>' +
           '<button class="cart-remove" type="button" data-line-remove>Remove</button>' +
         '</div>' +
       '</article>'

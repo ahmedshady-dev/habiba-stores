@@ -40,6 +40,27 @@
   font-display: swap;
 }
 
+/* Arabic faces, used only for the glyphs Fraunces and Manrope do not have:
+   the product and category names are Arabic, the rest of the site is English. */
+
+@font-face {
+  font-family: "Amiri";
+  src: url("/assets/fonts/amiri-arabic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+@font-face {
+  font-family: "Noto Sans Arabic";
+  src: url("/assets/fonts/noto-sans-arabic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;
+}
+
 /* 2. Tokens --------------------------------------------------------------- */
 
 :root {
@@ -57,8 +78,8 @@
   --line: rgba(25, 23, 18, 0.14);
   --line-soft: rgba(25, 23, 18, 0.08);
 
-  --display: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --text: "Manrope", "Helvetica Neue", Arial, sans-serif;
+  --display: "Fraunces", "Amiri", "Iowan Old Style", Georgia, serif;
+  --text: "Manrope", "Noto Sans Arabic", "Helvetica Neue", Arial, sans-serif;
 
   --step--1: clamp(0.78rem, 0.75rem + 0.15vw, 0.86rem);
   --step-0: clamp(0.95rem, 0.9rem + 0.25vw, 1.05rem);
@@ -76,6 +97,13 @@
 }
 
 /* 3. Reset and base type -------------------------------------------------- */
+
+/* The hidden attribute must win over the display rules below: the cart page
+   toggles whole blocks with it. */
+[hidden] {
+  display: none !important;
+}
+
 
 *,
 *::before,
@@ -160,6 +188,11 @@ button {
 :focus-visible {
   outline: 2px solid var(--clay);
   outline-offset: 3px;
+}
+
+[dir="auto"] {
+  line-height: 1.3;
+  text-align: left;
 }
 
 ::selection {

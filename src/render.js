@@ -190,7 +190,7 @@ export function productCard(product, index = 0) {
           </a>
           <div class="card-body">
             <p class="card-cat">${esc(product.category_name)}</p>
-            <h3 class="card-name"><a href="/product/${esc(product.slug)}.html">${esc(product.name)}</a></h3>
+            <h3 class="card-name" dir="auto"><a href="/product/${esc(product.slug)}.html">${esc(product.name)}</a></h3>
             <p class="card-price">${money(product.price)}${
               product.compare_at ? ` <s>${money(product.compare_at)}</s>` : ''
             }</p>
@@ -265,7 +265,7 @@ export function homePage({ categories, featured, store }) {
         <img src="/assets/img/hero-home.webp" alt="A warm sitting room with a sofa, cushions and a rug from Habiba Stores" width="1900" height="1250" fetchpriority="high">
         <a class="hero-tag" href="/product/${esc(story.slug)}.html">
           <span>In this room</span>
-          <strong>${esc(story.name)}</strong>
+          <strong dir="auto">${esc(story.name)}</strong>
           ${ICONS.arrow}
         </a>
       </div>
@@ -445,7 +445,7 @@ export function categoryPage({ category, products, categories, store }) {
             <a href="/">Home</a> <span>/</span> <a href="/shop.html">Shop</a> <span>/</span> <span>${esc(category.name)}</span>
           </nav>
           <p class="eyebrow">${esc(category.tagline)}</p>
-          <h1>${esc(category.name)}</h1>
+          <h1 dir="auto">${esc(category.name)}</h1>
           <p class="lede">${esc(category.intro)}</p>
           <div>
             <a class="link-arrow" href="/shop.html">Shop everything ${ICONS.arrow}</a>
@@ -534,7 +534,7 @@ export function productPage({ product, related, categories, store }) {
 
           <div class="product-info">
             <p class="eyebrow">${esc(product.category_name)}</p>
-            <h1>${esc(product.name)}</h1>
+            <h1 dir="auto">${esc(product.name)}</h1>
             <div class="price-row">
               <span>${money(product.price)}</span>
               ${product.compare_at ? `<s>${money(product.compare_at)}</s><span class="save">Save ${money(save)}</span>` : ''}

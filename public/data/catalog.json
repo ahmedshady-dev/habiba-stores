@@ -14,7 +14,7 @@
     {
       "id": 1,
       "slug": "towels",
-      "name": "Towels",
+      "name": "الفوط",
       "tagline": "Egyptian cotton, woven to last",
       "intro": "Long-staple Egyptian cotton, woven in Mahalla and finished with a soft, dense pile. These are the towels that get softer with every wash.",
       "image": "photo-1617811449482-31093c8cee16",
@@ -24,7 +24,7 @@
     {
       "id": 2,
       "slug": "bed-sheets",
-      "name": "Bed Sheets",
+      "name": "الملايات",
       "tagline": "The part of the day you look forward to",
       "intro": "Sateen, percale and stonewashed linen, cut to fit Egyptian mattress sizes. Cool in summer, warm in winter, quieter than you expect.",
       "image": "photo-1762199904138-d163fe89540a",
@@ -34,7 +34,7 @@
     {
       "id": 3,
       "slug": "pillows-cushions",
-      "name": "Pillows & Cushions",
+      "name": "الكوشات",
       "tagline": "Small things, big difference",
       "intro": "Cushion covers and filled pillows in linen, velvet and cotton. Change three cushions and the whole room changes with them.",
       "image": "photo-1611490135455-3a02bb9eb653",
@@ -44,7 +44,7 @@
     {
       "id": 4,
       "slug": "curtains",
-      "name": "Curtains",
+      "name": "الستائر",
       "tagline": "Light, handled properly",
       "intro": "Sheer voile for daylight, lined drapes for the afternoon sun. Made to measure on request, ready-made in three drops.",
       "image": "photo-1509644851169-2acc08aa25b5",
@@ -54,7 +54,7 @@
     {
       "id": 5,
       "slug": "sofas",
-      "name": "Sofas & Seating",
+      "name": "الكنب",
       "tagline": "Built for long sittings",
       "intro": "Beech frames, webbed seats, removable covers. Furniture for a house where the sitting room is used every day, not saved for guests.",
       "image": "photo-1590251024078-8a6d9f90b02d",
@@ -64,7 +64,7 @@
     {
       "id": 6,
       "slug": "rugs",
-      "name": "Rugs",
+      "name": "السجاد",
       "tagline": "Underfoot, under everything",
       "intro": "Hand-knotted wool, flatweave cotton and jute, in sizes from a doorway to a full sitting room. Every rug is photographed flat so you can read the pattern.",
       "image": "photo-1603913996638-c01100417b4a",
@@ -74,7 +74,7 @@
     {
       "id": 7,
       "slug": "table-linen",
-      "name": "Table Linen",
+      "name": "مفارش السفرة",
       "tagline": "The table, set properly",
       "intro": "Cotton and linen tablecloths, runners and napkins that survive a full Friday lunch and still iron flat.",
       "image": "photo-1647507146394-ea471abc800d",
@@ -85,26 +85,26 @@
   "products": [
     {
       "slug": "sakina-bath-towel-set",
-      "name": "Sakina Bath Towel Set",
+      "name": "طقم فوط سكينة",
       "price": 690,
       "compare_at": 820,
       "category": "towels",
-      "category_name": "Towels",
+      "category_name": "الفوط",
       "image": "photo-1631015108968-ba3b87f89005",
       "sizes": [
         "Bath",
         "Hand",
         "Face"
       ],
-      "stock": 24
+      "stock": 22
     },
     {
       "slug": "layla-sateen-sheet-set",
-      "name": "Layla Sateen Sheet Set",
+      "name": "طقم ملاية ساتان ليلى",
       "price": 1490,
       "compare_at": null,
       "category": "bed-sheets",
-      "category_name": "Bed Sheets",
+      "category_name": "الملايات",
       "image": "photo-1564019472231-4586c552dc27",
       "sizes": [
         "Single",
@@ -116,11 +116,11 @@
     },
     {
       "slug": "nubian-cushion-cover",
-      "name": "Nubian Embroidered Cushion",
+      "name": "كوشة نوبية مطرزة",
       "price": 295,
       "compare_at": null,
       "category": "pillows-cushions",
-      "category_name": "Pillows & Cushions",
+      "category_name": "الكوشات",
       "image": "photo-1595622543083-5081cbe96e24",
       "sizes": [
         "45 × 45 cm"
@@ -129,11 +129,11 @@
     },
     {
       "slug": "blackout-bedroom-panel",
-      "name": "Blackout Bedroom Panel",
+      "name": "بندة تعتيم للأوضة",
       "price": 690,
       "compare_at": null,
       "category": "curtains",
-      "category_name": "Curtains",
+      "category_name": "الستائر",
       "image": "photo-1577955107081-92c3197fb6cb",
       "sizes": [
         "140 × 260 cm",
@@ -143,24 +143,24 @@
     },
     {
       "slug": "zahra-three-seat-sofa",
-      "name": "Zahra Three-Seat Sofa",
+      "name": "كنبة زهرة ثلاث مقاعد",
       "price": 12900,
       "compare_at": null,
       "category": "sofas",
-      "category_name": "Sofas & Seating",
+      "category_name": "الكنب",
       "image": "photo-1590251024078-8a6d9f90b02d",
       "sizes": [
         "220 × 92 × 82 cm"
       ],
-      "stock": 4
+      "stock": 3
     },
     {
       "slug": "khan-wool-rug",
-      "name": "Khan Wool Rug",
+      "name": "سجادة خان صوف",
       "price": 3200,
       "compare_at": null,
       "category": "rugs",
-      "category_name": "Rugs",
+      "category_name": "السجاد",
       "image": "photo-1546550879-3b71f2427ae0",
       "sizes": [
         "120 × 180 cm",
@@ -170,11 +170,11 @@
     },
     {
       "slug": "gingham-tablecloth",
-      "name": "Gingham Tablecloth",
+      "name": "مفرش سفرة كاروهات",
       "price": 420,
       "compare_at": null,
       "category": "table-linen",
-      "category_name": "Table Linen",
+      "category_name": "مفارش السفرة",
       "image": "photo-1647507146394-ea471abc800d",
       "sizes": [
         "150 × 220 cm",
@@ -184,11 +184,11 @@
     },
     {
       "slug": "nile-ribbed-hand-towel",
-      "name": "Nile Ribbed Hand Towel",
+      "name": "فوطة يد نايل مضلعة",
       "price": 185,
       "compare_at": null,
       "category": "towels",
-      "category_name": "Towels",
+      "category_name": "الفوط",
       "image": "photo-1638232928539-6e91c47ddec5",
       "sizes": [
         "Hand",
@@ -198,25 +198,25 @@
     },
     {
       "slug": "waffle-spa-towel",
-      "name": "Waffle Spa Towel",
+      "name": "فوطة وافل سبا",
       "price": 320,
       "compare_at": null,
       "category": "towels",
-      "category_name": "Towels",
+      "category_name": "الفوط",
       "image": "photo-1620000190821-abd8f262b86f",
       "sizes": [
         "Bath",
         "Hand"
       ],
-      "stock": 18
+      "stock": 15
     },
     {
       "slug": "cairo-bath-sheet",
-      "name": "Cairo Bath Sheet",
+      "name": "فوطة حمام القاهرة",
       "price": 440,
       "compare_at": null,
       "category": "towels",
-      "category_name": "Towels",
+      "category_name": "الفوط",
       "image": "photo-1666934209606-a955a12edd63",
       "sizes": [
         "100 × 150 cm"
@@ -225,11 +225,11 @@
     },
     {
       "slug": "white-duvet-cover",
-      "name": "Everyday Duvet Cover",
+      "name": "كيس لحاف أبيض",
       "price": 1180,
       "compare_at": null,
       "category": "bed-sheets",
-      "category_name": "Bed Sheets",
+      "category_name": "الملايات",
       "image": "photo-1762199904164-fff3ac17fc9e",
       "sizes": [
         "Single",
@@ -241,11 +241,11 @@
     },
     {
       "slug": "stonewashed-linen-sheet-set",
-      "name": "Stonewashed Linen Sheet Set",
+      "name": "طقم ملاية كتان مغسول",
       "price": 1690,
       "compare_at": null,
       "category": "bed-sheets",
-      "category_name": "Bed Sheets",
+      "category_name": "الملايات",
       "image": "photo-1444341658138-5fbf6377e0cf",
       "sizes": [
         "Double",
@@ -256,11 +256,11 @@
     },
     {
       "slug": "percale-everyday-set",
-      "name": "Percale Everyday Set",
+      "name": "طقم ملاية بيركال",
       "price": 890,
       "compare_at": 1050,
       "category": "bed-sheets",
-      "category_name": "Bed Sheets",
+      "category_name": "الملايات",
       "image": "photo-1601276174812-63280a55656e",
       "sizes": [
         "Single",
@@ -271,11 +271,11 @@
     },
     {
       "slug": "velvet-throw-pillow",
-      "name": "Velvet Throw Pillow",
+      "name": "كوشة فيلفيت",
       "price": 340,
       "compare_at": null,
       "category": "pillows-cushions",
-      "category_name": "Pillows & Cushions",
+      "category_name": "الكوشات",
       "image": "photo-1553114552-c4ece3a33c93",
       "sizes": [
         "40 × 40 cm",
@@ -285,11 +285,11 @@
     },
     {
       "slug": "boucle-accent-cushion",
-      "name": "Bouclé Accent Cushion",
+      "name": "كوشة بوكليه",
       "price": 420,
       "compare_at": null,
       "category": "pillows-cushions",
-      "category_name": "Pillows & Cushions",
+      "category_name": "الكوشات",
       "image": "photo-1696774276390-6ce82111140f",
       "sizes": [
         "45 × 45 cm"
@@ -298,11 +298,11 @@
     },
     {
       "slug": "linen-cushion-pair",
-      "name": "Linen Cushion Pair",
+      "name": "جوز كوشات كتان",
       "price": 380,
       "compare_at": 460,
       "category": "pillows-cushions",
-      "category_name": "Pillows & Cushions",
+      "category_name": "الكوشات",
       "image": "photo-1611490135455-3a02bb9eb653",
       "sizes": [
         "50 × 50 cm",
@@ -312,11 +312,11 @@
     },
     {
       "slug": "sheer-voile-panel",
-      "name": "Sheer Voile Panel",
+      "name": "بندة شيفون خفيفة",
       "price": 480,
       "compare_at": null,
       "category": "curtains",
-      "category_name": "Curtains",
+      "category_name": "الستائر",
       "image": "photo-1473252812967-d565c3607e28",
       "sizes": [
         "140 × 300 cm",
@@ -326,11 +326,11 @@
     },
     {
       "slug": "linen-blend-drape",
-      "name": "Linen Blend Drape",
+      "name": "بندة كتان مخلوط",
       "price": 820,
       "compare_at": null,
       "category": "curtains",
-      "category_name": "Curtains",
+      "category_name": "الستائر",
       "image": "photo-1697896254034-393521f6fd6f",
       "sizes": [
         "140 × 280 cm",
@@ -340,11 +340,11 @@
     },
     {
       "slug": "terra-lined-drape",
-      "name": "Terra Lined Drape",
+      "name": "بندة تيرا مبطنة",
       "price": 940,
       "compare_at": null,
       "category": "curtains",
-      "category_name": "Curtains",
+      "category_name": "الستائر",
       "image": "photo-1637964034233-b9b1d3619535",
       "sizes": [
         "140 × 280 cm",
@@ -354,11 +354,11 @@
     },
     {
       "slug": "olive-velvet-loveseat",
-      "name": "Olive Velvet Loveseat",
+      "name": "كنبة فيلفيت زيتوني",
       "price": 8400,
       "compare_at": null,
       "category": "sofas",
-      "category_name": "Sofas & Seating",
+      "category_name": "الكنب",
       "image": "photo-1623353283172-2518d7e6f5ab",
       "sizes": [
         "160 × 88 × 80 cm"
@@ -367,11 +367,11 @@
     },
     {
       "slug": "hana-accent-chair",
-      "name": "Hana Accent Chair",
+      "name": "كرسي هناء",
       "price": 4600,
       "compare_at": null,
       "category": "sofas",
-      "category_name": "Sofas & Seating",
+      "category_name": "الكنب",
       "image": "photo-1650300636679-b3310a41638d",
       "sizes": [
         "78 × 80 × 84 cm"
@@ -380,11 +380,11 @@
     },
     {
       "slug": "cedar-modular-sofa",
-      "name": "Cedar Modular Sofa",
+      "name": "كنبة سيدار مودولار",
       "price": 15500,
       "compare_at": 17400,
       "category": "sofas",
-      "category_name": "Sofas & Seating",
+      "category_name": "الكنب",
       "image": "photo-1665522557933-03af6066fb7d",
       "sizes": [
         "270 × 95 × 80 cm",
@@ -394,11 +394,11 @@
     },
     {
       "slug": "oasis-flatweave-rug",
-      "name": "Oasis Flatweave Rug",
+      "name": "سجادة واحة مسطحة",
       "price": 2450,
       "compare_at": null,
       "category": "rugs",
-      "category_name": "Rugs",
+      "category_name": "السجاد",
       "image": "photo-1594040226829-7f251ab46d80",
       "sizes": [
         "120 × 180 cm",
@@ -408,11 +408,11 @@
     },
     {
       "slug": "delta-handknotted-rug",
-      "name": "Delta Hand-Knotted Rug",
+      "name": "سجادة دلتا معقودة باليد",
       "price": 5800,
       "compare_at": null,
       "category": "rugs",
-      "category_name": "Rugs",
+      "category_name": "السجاد",
       "image": "photo-1652634213812-f0deeb1de78e",
       "sizes": [
         "160 × 230 cm",
@@ -422,11 +422,11 @@
     },
     {
       "slug": "sahara-jute-rug",
-      "name": "Sahara Jute Rug",
+      "name": "سجادة صحارى جوت",
       "price": 1950,
       "compare_at": null,
       "category": "rugs",
-      "category_name": "Rugs",
+      "category_name": "السجاد",
       "image": "photo-1603913996638-c01100417b4a",
       "sizes": [
         "120 × 180 cm",
@@ -436,11 +436,11 @@
     },
     {
       "slug": "linen-table-runner",
-      "name": "Linen Table Runner",
+      "name": "رنر سفرة كتان",
       "price": 260,
       "compare_at": null,
       "category": "table-linen",
-      "category_name": "Table Linen",
+      "category_name": "مفارش السفرة",
       "image": "photo-1698576555942-6cb9d897c93e",
       "sizes": [
         "45 × 200 cm"
@@ -449,11 +449,11 @@
     },
     {
       "slug": "cotton-napkin-set",
-      "name": "Cotton Napkin Set of Four",
+      "name": "طقم مناديل قطن",
       "price": 190,
       "compare_at": null,
       "category": "table-linen",
-      "category_name": "Table Linen",
+      "category_name": "مفارش السفرة",
       "image": "photo-1764874299343-e55d7af327cd",
       "sizes": [
         "45 × 45 cm",
@@ -463,11 +463,11 @@
     },
     {
       "slug": "damask-tablecloth",
-      "name": "Damask Tablecloth",
+      "name": "مفرش سفرة دمشقي",
       "price": 560,
       "compare_at": 640,
       "category": "table-linen",
-      "category_name": "Table Linen",
+      "category_name": "مفارش السفرة",
       "image": "photo-1544576623-d817a825bc64",
       "sizes": [
         "150 × 220 cm",

@@ -22,7 +22,7 @@ export const store = {
 export const categories = [
   {
     slug: 'towels',
-    name: 'Towels',
+    name: 'الفوط',
     tagline: 'Egyptian cotton, woven to last',
     intro:
       'Long-staple Egyptian cotton, woven in Mahalla and finished with a soft, dense pile. These are the towels that get softer with every wash.',
@@ -30,7 +30,7 @@ export const categories = [
   },
   {
     slug: 'bed-sheets',
-    name: 'Bed Sheets',
+    name: 'الملايات',
     tagline: 'The part of the day you look forward to',
     intro:
       'Sateen, percale and stonewashed linen, cut to fit Egyptian mattress sizes. Cool in summer, warm in winter, quieter than you expect.',
@@ -38,7 +38,7 @@ export const categories = [
   },
   {
     slug: 'pillows-cushions',
-    name: 'Pillows & Cushions',
+    name: 'الكوشات',
     tagline: 'Small things, big difference',
     intro:
       'Cushion covers and filled pillows in linen, velvet and cotton. Change three cushions and the whole room changes with them.',
@@ -46,7 +46,7 @@ export const categories = [
   },
   {
     slug: 'curtains',
-    name: 'Curtains',
+    name: 'الستائر',
     tagline: 'Light, handled properly',
     intro:
       'Sheer voile for daylight, lined drapes for the afternoon sun. Made to measure on request, ready-made in three drops.',
@@ -54,7 +54,7 @@ export const categories = [
   },
   {
     slug: 'sofas',
-    name: 'Sofas & Seating',
+    name: 'الكنب',
     tagline: 'Built for long sittings',
     intro:
       'Beech frames, webbed seats, removable covers. Furniture for a house where the sitting room is used every day, not saved for guests.',
@@ -62,7 +62,7 @@ export const categories = [
   },
   {
     slug: 'rugs',
-    name: 'Rugs',
+    name: 'السجاد',
     tagline: 'Underfoot, under everything',
     intro:
       'Hand-knotted wool, flatweave cotton and jute, in sizes from a doorway to a full sitting room. Every rug is photographed flat so you can read the pattern.',
@@ -70,7 +70,7 @@ export const categories = [
   },
   {
     slug: 'table-linen',
-    name: 'Table Linen',
+    name: 'مفارش السفرة',
     tagline: 'The table, set properly',
     intro:
       'Cotton and linen tablecloths, runners and napkins that survive a full Friday lunch and still iron flat.',
@@ -83,7 +83,7 @@ export const products = [
   // ---------------------------------------------------------------- towels
   {
     slug: 'sakina-bath-towel-set',
-    name: 'Sakina Bath Towel Set',
+    name: 'طقم فوط سكينة',
     category: 'towels',
     price: 690,
     compare_at: 820,
@@ -100,7 +100,7 @@ export const products = [
   },
   {
     slug: 'nile-ribbed-hand-towel',
-    name: 'Nile Ribbed Hand Towel',
+    name: 'فوطة يد نايل مضلعة',
     category: 'towels',
     price: 185,
     stock: 60,
@@ -114,7 +114,7 @@ export const products = [
   },
   {
     slug: 'waffle-spa-towel',
-    name: 'Waffle Spa Towel',
+    name: 'فوطة وافل سبا',
     category: 'towels',
     price: 320,
     badge: 'New',
@@ -129,7 +129,7 @@ export const products = [
   },
   {
     slug: 'cairo-bath-sheet',
-    name: 'Cairo Bath Sheet',
+    name: 'فوطة حمام القاهرة',
     category: 'towels',
     price: 440,
     stock: 30,
@@ -145,7 +145,7 @@ export const products = [
   // ------------------------------------------------------------ bed sheets
   {
     slug: 'layla-sateen-sheet-set',
-    name: 'Layla Sateen Sheet Set',
+    name: 'طقم ملاية ساتان ليلى',
     category: 'bed-sheets',
     price: 1490,
     featured: 1,
@@ -160,7 +160,7 @@ export const products = [
   },
   {
     slug: 'white-duvet-cover',
-    name: 'Everyday Duvet Cover',
+    name: 'كيس لحاف أبيض',
     category: 'bed-sheets',
     price: 1180,
     stock: 20,
@@ -174,7 +174,7 @@ export const products = [
   },
   {
     slug: 'stonewashed-linen-sheet-set',
-    name: 'Stonewashed Linen Sheet Set',
+    name: 'طقم ملاية كتان مغسول',
     category: 'bed-sheets',
     price: 1690,
     badge: 'New',
@@ -189,7 +189,7 @@ export const products = [
   },
   {
     slug: 'percale-everyday-set',
-    name: 'Percale Everyday Set',
+    name: 'طقم ملاية بيركال',
     category: 'bed-sheets',
     price: 890,
     compare_at: 1050,
@@ -206,7 +206,7 @@ export const products = [
   // -------------------------------------------------------- pillows, cushions
   {
     slug: 'nubian-cushion-cover',
-    name: 'Nubian Embroidered Cushion',
+    name: 'كوشة نوبية مطرزة',
     category: 'pillows-cushions',
     price: 295,
     featured: 1,
@@ -221,7 +221,7 @@ export const products = [
   },
   {
     slug: 'velvet-throw-pillow',
-    name: 'Velvet Throw Pillow',
+    name: 'كوشة فيلفيت',
     category: 'pillows-cushions',
     price: 340,
     stock: 41,
@@ -235,7 +235,7 @@ export const products = [
   },
   {
     slug: 'boucle-accent-cushion',
-    name: 'Bouclé Accent Cushion',
+    name: 'كوشة بوكليه',
     category: 'pillows-cushions',
     price: 420,
     badge: 'New',
@@ -250,7 +250,7 @@ export const products = [
   },
   {
     slug: 'linen-cushion-pair',
-    name: 'Linen Cushion Pair',
+    name: 'جوز كوشات كتان',
     category: 'pillows-cushions',
     price: 380,
     compare_at: 460,
@@ -267,7 +267,7 @@ export const products = [
   // --------------------------------------------------------------- curtains
   {
     slug: 'sheer-voile-panel',
-    name: 'Sheer Voile Panel',
+    name: 'بندة شيفون خفيفة',
     category: 'curtains',
     price: 480,
     stock: 28,
@@ -281,7 +281,7 @@ export const products = [
   },
   {
     slug: 'blackout-bedroom-panel',
-    name: 'Blackout Bedroom Panel',
+    name: 'بندة تعتيم للأوضة',
     category: 'curtains',
     price: 690,
     featured: 1,
@@ -296,7 +296,7 @@ export const products = [
   },
   {
     slug: 'linen-blend-drape',
-    name: 'Linen Blend Drape',
+    name: 'بندة كتان مخلوط',
     category: 'curtains',
     price: 820,
     stock: 12,
@@ -310,7 +310,7 @@ export const products = [
   },
   {
     slug: 'terra-lined-drape',
-    name: 'Terra Lined Drape',
+    name: 'بندة تيرا مبطنة',
     category: 'curtains',
     price: 940,
     stock: 10,
@@ -326,7 +326,7 @@ export const products = [
   // ----------------------------------------------------------------- sofas
   {
     slug: 'zahra-three-seat-sofa',
-    name: 'Zahra Three-Seat Sofa',
+    name: 'كنبة زهرة ثلاث مقاعد',
     category: 'sofas',
     price: 12900,
     featured: 1,
@@ -341,7 +341,7 @@ export const products = [
   },
   {
     slug: 'olive-velvet-loveseat',
-    name: 'Olive Velvet Loveseat',
+    name: 'كنبة فيلفيت زيتوني',
     category: 'sofas',
     price: 8400,
     stock: 6,
@@ -355,7 +355,7 @@ export const products = [
   },
   {
     slug: 'hana-accent-chair',
-    name: 'Hana Accent Chair',
+    name: 'كرسي هناء',
     category: 'sofas',
     price: 4600,
     badge: 'New',
@@ -370,7 +370,7 @@ export const products = [
   },
   {
     slug: 'cedar-modular-sofa',
-    name: 'Cedar Modular Sofa',
+    name: 'كنبة سيدار مودولار',
     category: 'sofas',
     price: 15500,
     compare_at: 17400,
@@ -387,7 +387,7 @@ export const products = [
   // ------------------------------------------------------------------ rugs
   {
     slug: 'khan-wool-rug',
-    name: 'Khan Wool Rug',
+    name: 'سجادة خان صوف',
     category: 'rugs',
     price: 3200,
     featured: 1,
@@ -402,7 +402,7 @@ export const products = [
   },
   {
     slug: 'oasis-flatweave-rug',
-    name: 'Oasis Flatweave Rug',
+    name: 'سجادة واحة مسطحة',
     category: 'rugs',
     price: 2450,
     stock: 11,
@@ -416,7 +416,7 @@ export const products = [
   },
   {
     slug: 'delta-handknotted-rug',
-    name: 'Delta Hand-Knotted Rug',
+    name: 'سجادة دلتا معقودة باليد',
     category: 'rugs',
     price: 5800,
     stock: 4,
@@ -430,7 +430,7 @@ export const products = [
   },
   {
     slug: 'sahara-jute-rug',
-    name: 'Sahara Jute Rug',
+    name: 'سجادة صحارى جوت',
     category: 'rugs',
     price: 1950,
     badge: 'New',
@@ -447,7 +447,7 @@ export const products = [
   // ----------------------------------------------------------- table linen
   {
     slug: 'gingham-tablecloth',
-    name: 'Gingham Tablecloth',
+    name: 'مفرش سفرة كاروهات',
     category: 'table-linen',
     price: 420,
     featured: 1,
@@ -462,7 +462,7 @@ export const products = [
   },
   {
     slug: 'linen-table-runner',
-    name: 'Linen Table Runner',
+    name: 'رنر سفرة كتان',
     category: 'table-linen',
     price: 260,
     stock: 30,
@@ -476,7 +476,7 @@ export const products = [
   },
   {
     slug: 'cotton-napkin-set',
-    name: 'Cotton Napkin Set of Four',
+    name: 'طقم مناديل قطن',
     category: 'table-linen',
     price: 190,
     stock: 44,
@@ -490,7 +490,7 @@ export const products = [
   },
   {
     slug: 'damask-tablecloth',
-    name: 'Damask Tablecloth',
+    name: 'مفرش سفرة دمشقي',
     category: 'table-linen',
     price: 560,
     compare_at: 640,
