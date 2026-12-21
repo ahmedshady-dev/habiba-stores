@@ -1,0 +1,479 @@
+{
+  "store": {
+    "name": "Habiba Stores",
+    "tagline": "Furniture and home textiles, made for the way Egyptians live.",
+    "manager": "Shady Eid",
+    "city": "Tanta, Gharbia",
+    "country": "Egypt",
+    "currency": "EGP",
+    "shipping": 75,
+    "freeShippingOver": 2500,
+    "portfolio": "https://ahmed-shady.beacon.host"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "slug": "towels",
+      "name": "Towels",
+      "tagline": "Egyptian cotton, woven to last",
+      "intro": "Long-staple Egyptian cotton, woven in Mahalla and finished with a soft, dense pile. These are the towels that get softer with every wash.",
+      "image": "photo-1617811449482-31093c8cee16",
+      "sort_order": 0,
+      "product_count": 4
+    },
+    {
+      "id": 2,
+      "slug": "bed-sheets",
+      "name": "Bed Sheets",
+      "tagline": "The part of the day you look forward to",
+      "intro": "Sateen, percale and stonewashed linen, cut to fit Egyptian mattress sizes. Cool in summer, warm in winter, quieter than you expect.",
+      "image": "photo-1762199904138-d163fe89540a",
+      "sort_order": 1,
+      "product_count": 4
+    },
+    {
+      "id": 3,
+      "slug": "pillows-cushions",
+      "name": "Pillows & Cushions",
+      "tagline": "Small things, big difference",
+      "intro": "Cushion covers and filled pillows in linen, velvet and cotton. Change three cushions and the whole room changes with them.",
+      "image": "photo-1611490135455-3a02bb9eb653",
+      "sort_order": 2,
+      "product_count": 4
+    },
+    {
+      "id": 4,
+      "slug": "curtains",
+      "name": "Curtains",
+      "tagline": "Light, handled properly",
+      "intro": "Sheer voile for daylight, lined drapes for the afternoon sun. Made to measure on request, ready-made in three drops.",
+      "image": "photo-1509644851169-2acc08aa25b5",
+      "sort_order": 3,
+      "product_count": 4
+    },
+    {
+      "id": 5,
+      "slug": "sofas",
+      "name": "Sofas & Seating",
+      "tagline": "Built for long sittings",
+      "intro": "Beech frames, webbed seats, removable covers. Furniture for a house where the sitting room is used every day, not saved for guests.",
+      "image": "photo-1590251024078-8a6d9f90b02d",
+      "sort_order": 4,
+      "product_count": 4
+    },
+    {
+      "id": 6,
+      "slug": "rugs",
+      "name": "Rugs",
+      "tagline": "Underfoot, under everything",
+      "intro": "Hand-knotted wool, flatweave cotton and jute, in sizes from a doorway to a full sitting room. Every rug is photographed flat so you can read the pattern.",
+      "image": "photo-1603913996638-c01100417b4a",
+      "sort_order": 5,
+      "product_count": 4
+    },
+    {
+      "id": 7,
+      "slug": "table-linen",
+      "name": "Table Linen",
+      "tagline": "The table, set properly",
+      "intro": "Cotton and linen tablecloths, runners and napkins that survive a full Friday lunch and still iron flat.",
+      "image": "photo-1647507146394-ea471abc800d",
+      "sort_order": 6,
+      "product_count": 4
+    }
+  ],
+  "products": [
+    {
+      "slug": "sakina-bath-towel-set",
+      "name": "Sakina Bath Towel Set",
+      "price": 690,
+      "compare_at": 820,
+      "category": "towels",
+      "category_name": "Towels",
+      "image": "photo-1631015108968-ba3b87f89005",
+      "sizes": [
+        "Bath",
+        "Hand",
+        "Face"
+      ],
+      "stock": 24
+    },
+    {
+      "slug": "layla-sateen-sheet-set",
+      "name": "Layla Sateen Sheet Set",
+      "price": 1490,
+      "compare_at": null,
+      "category": "bed-sheets",
+      "category_name": "Bed Sheets",
+      "image": "photo-1564019472231-4586c552dc27",
+      "sizes": [
+        "Single",
+        "Double",
+        "Queen",
+        "King"
+      ],
+      "stock": 14
+    },
+    {
+      "slug": "nubian-cushion-cover",
+      "name": "Nubian Embroidered Cushion",
+      "price": 295,
+      "compare_at": null,
+      "category": "pillows-cushions",
+      "category_name": "Pillows & Cushions",
+      "image": "photo-1595622543083-5081cbe96e24",
+      "sizes": [
+        "45 × 45 cm"
+      ],
+      "stock": 34
+    },
+    {
+      "slug": "blackout-bedroom-panel",
+      "name": "Blackout Bedroom Panel",
+      "price": 690,
+      "compare_at": null,
+      "category": "curtains",
+      "category_name": "Curtains",
+      "image": "photo-1577955107081-92c3197fb6cb",
+      "sizes": [
+        "140 × 260 cm",
+        "per panel"
+      ],
+      "stock": 17
+    },
+    {
+      "slug": "zahra-three-seat-sofa",
+      "name": "Zahra Three-Seat Sofa",
+      "price": 12900,
+      "compare_at": null,
+      "category": "sofas",
+      "category_name": "Sofas & Seating",
+      "image": "photo-1590251024078-8a6d9f90b02d",
+      "sizes": [
+        "220 × 92 × 82 cm"
+      ],
+      "stock": 4
+    },
+    {
+      "slug": "khan-wool-rug",
+      "name": "Khan Wool Rug",
+      "price": 3200,
+      "compare_at": null,
+      "category": "rugs",
+      "category_name": "Rugs",
+      "image": "photo-1546550879-3b71f2427ae0",
+      "sizes": [
+        "120 × 180 cm",
+        "160 × 230 cm"
+      ],
+      "stock": 7
+    },
+    {
+      "slug": "gingham-tablecloth",
+      "name": "Gingham Tablecloth",
+      "price": 420,
+      "compare_at": null,
+      "category": "table-linen",
+      "category_name": "Table Linen",
+      "image": "photo-1647507146394-ea471abc800d",
+      "sizes": [
+        "150 × 220 cm",
+        "150 × 300 cm"
+      ],
+      "stock": 25
+    },
+    {
+      "slug": "nile-ribbed-hand-towel",
+      "name": "Nile Ribbed Hand Towel",
+      "price": 185,
+      "compare_at": null,
+      "category": "towels",
+      "category_name": "Towels",
+      "image": "photo-1638232928539-6e91c47ddec5",
+      "sizes": [
+        "Hand",
+        "Guest"
+      ],
+      "stock": 60
+    },
+    {
+      "slug": "waffle-spa-towel",
+      "name": "Waffle Spa Towel",
+      "price": 320,
+      "compare_at": null,
+      "category": "towels",
+      "category_name": "Towels",
+      "image": "photo-1620000190821-abd8f262b86f",
+      "sizes": [
+        "Bath",
+        "Hand"
+      ],
+      "stock": 18
+    },
+    {
+      "slug": "cairo-bath-sheet",
+      "name": "Cairo Bath Sheet",
+      "price": 440,
+      "compare_at": null,
+      "category": "towels",
+      "category_name": "Towels",
+      "image": "photo-1666934209606-a955a12edd63",
+      "sizes": [
+        "100 × 150 cm"
+      ],
+      "stock": 30
+    },
+    {
+      "slug": "white-duvet-cover",
+      "name": "Everyday Duvet Cover",
+      "price": 1180,
+      "compare_at": null,
+      "category": "bed-sheets",
+      "category_name": "Bed Sheets",
+      "image": "photo-1762199904164-fff3ac17fc9e",
+      "sizes": [
+        "Single",
+        "Double",
+        "Queen",
+        "King"
+      ],
+      "stock": 20
+    },
+    {
+      "slug": "stonewashed-linen-sheet-set",
+      "name": "Stonewashed Linen Sheet Set",
+      "price": 1690,
+      "compare_at": null,
+      "category": "bed-sheets",
+      "category_name": "Bed Sheets",
+      "image": "photo-1444341658138-5fbf6377e0cf",
+      "sizes": [
+        "Double",
+        "Queen",
+        "King"
+      ],
+      "stock": 9
+    },
+    {
+      "slug": "percale-everyday-set",
+      "name": "Percale Everyday Set",
+      "price": 890,
+      "compare_at": 1050,
+      "category": "bed-sheets",
+      "category_name": "Bed Sheets",
+      "image": "photo-1601276174812-63280a55656e",
+      "sizes": [
+        "Single",
+        "Double",
+        "Queen"
+      ],
+      "stock": 26
+    },
+    {
+      "slug": "velvet-throw-pillow",
+      "name": "Velvet Throw Pillow",
+      "price": 340,
+      "compare_at": null,
+      "category": "pillows-cushions",
+      "category_name": "Pillows & Cushions",
+      "image": "photo-1553114552-c4ece3a33c93",
+      "sizes": [
+        "40 × 40 cm",
+        "50 × 50 cm"
+      ],
+      "stock": 41
+    },
+    {
+      "slug": "boucle-accent-cushion",
+      "name": "Bouclé Accent Cushion",
+      "price": 420,
+      "compare_at": null,
+      "category": "pillows-cushions",
+      "category_name": "Pillows & Cushions",
+      "image": "photo-1696774276390-6ce82111140f",
+      "sizes": [
+        "45 × 45 cm"
+      ],
+      "stock": 16
+    },
+    {
+      "slug": "linen-cushion-pair",
+      "name": "Linen Cushion Pair",
+      "price": 380,
+      "compare_at": 460,
+      "category": "pillows-cushions",
+      "category_name": "Pillows & Cushions",
+      "image": "photo-1611490135455-3a02bb9eb653",
+      "sizes": [
+        "50 × 50 cm",
+        "pair"
+      ],
+      "stock": 22
+    },
+    {
+      "slug": "sheer-voile-panel",
+      "name": "Sheer Voile Panel",
+      "price": 480,
+      "compare_at": null,
+      "category": "curtains",
+      "category_name": "Curtains",
+      "image": "photo-1473252812967-d565c3607e28",
+      "sizes": [
+        "140 × 300 cm",
+        "per panel"
+      ],
+      "stock": 28
+    },
+    {
+      "slug": "linen-blend-drape",
+      "name": "Linen Blend Drape",
+      "price": 820,
+      "compare_at": null,
+      "category": "curtains",
+      "category_name": "Curtains",
+      "image": "photo-1697896254034-393521f6fd6f",
+      "sizes": [
+        "140 × 280 cm",
+        "per panel"
+      ],
+      "stock": 12
+    },
+    {
+      "slug": "terra-lined-drape",
+      "name": "Terra Lined Drape",
+      "price": 940,
+      "compare_at": null,
+      "category": "curtains",
+      "category_name": "Curtains",
+      "image": "photo-1637964034233-b9b1d3619535",
+      "sizes": [
+        "140 × 280 cm",
+        "per panel"
+      ],
+      "stock": 10
+    },
+    {
+      "slug": "olive-velvet-loveseat",
+      "name": "Olive Velvet Loveseat",
+      "price": 8400,
+      "compare_at": null,
+      "category": "sofas",
+      "category_name": "Sofas & Seating",
+      "image": "photo-1623353283172-2518d7e6f5ab",
+      "sizes": [
+        "160 × 88 × 80 cm"
+      ],
+      "stock": 6
+    },
+    {
+      "slug": "hana-accent-chair",
+      "name": "Hana Accent Chair",
+      "price": 4600,
+      "compare_at": null,
+      "category": "sofas",
+      "category_name": "Sofas & Seating",
+      "image": "photo-1650300636679-b3310a41638d",
+      "sizes": [
+        "78 × 80 × 84 cm"
+      ],
+      "stock": 8
+    },
+    {
+      "slug": "cedar-modular-sofa",
+      "name": "Cedar Modular Sofa",
+      "price": 15500,
+      "compare_at": 17400,
+      "category": "sofas",
+      "category_name": "Sofas & Seating",
+      "image": "photo-1665522557933-03af6066fb7d",
+      "sizes": [
+        "270 × 95 × 80 cm",
+        "three modules"
+      ],
+      "stock": 3
+    },
+    {
+      "slug": "oasis-flatweave-rug",
+      "name": "Oasis Flatweave Rug",
+      "price": 2450,
+      "compare_at": null,
+      "category": "rugs",
+      "category_name": "Rugs",
+      "image": "photo-1594040226829-7f251ab46d80",
+      "sizes": [
+        "120 × 180 cm",
+        "160 × 230 cm"
+      ],
+      "stock": 11
+    },
+    {
+      "slug": "delta-handknotted-rug",
+      "name": "Delta Hand-Knotted Rug",
+      "price": 5800,
+      "compare_at": null,
+      "category": "rugs",
+      "category_name": "Rugs",
+      "image": "photo-1652634213812-f0deeb1de78e",
+      "sizes": [
+        "160 × 230 cm",
+        "200 × 300 cm"
+      ],
+      "stock": 4
+    },
+    {
+      "slug": "sahara-jute-rug",
+      "name": "Sahara Jute Rug",
+      "price": 1950,
+      "compare_at": null,
+      "category": "rugs",
+      "category_name": "Rugs",
+      "image": "photo-1603913996638-c01100417b4a",
+      "sizes": [
+        "120 × 180 cm",
+        "160 × 230 cm"
+      ],
+      "stock": 13
+    },
+    {
+      "slug": "linen-table-runner",
+      "name": "Linen Table Runner",
+      "price": 260,
+      "compare_at": null,
+      "category": "table-linen",
+      "category_name": "Table Linen",
+      "image": "photo-1698576555942-6cb9d897c93e",
+      "sizes": [
+        "45 × 200 cm"
+      ],
+      "stock": 30
+    },
+    {
+      "slug": "cotton-napkin-set",
+      "name": "Cotton Napkin Set of Four",
+      "price": 190,
+      "compare_at": null,
+      "category": "table-linen",
+      "category_name": "Table Linen",
+      "image": "photo-1764874299343-e55d7af327cd",
+      "sizes": [
+        "45 × 45 cm",
+        "set of four"
+      ],
+      "stock": 44
+    },
+    {
+      "slug": "damask-tablecloth",
+      "name": "Damask Tablecloth",
+      "price": 560,
+      "compare_at": 640,
+      "category": "table-linen",
+      "category_name": "Table Linen",
+      "image": "photo-1544576623-d817a825bc64",
+      "sizes": [
+        "150 × 220 cm",
+        "150 × 300 cm"
+      ],
+      "stock": 15
+    }
+  ]
+}
