@@ -1,7 +1,10 @@
 # Habiba Stores
 
-A furniture and home-textiles store for Tanta, run by Shady Eid: seven
-categories, twenty-eight pieces, and an order book behind them.
+A demo storefront for a furniture and home-textiles shop in Tanta: seven
+categories, twenty-eight sample pieces, and an order book behind them. The
+store name, the manager credit (Shady Eid) and the seven Arabic category names
+came from the brief; the rest of the copy is sample text, the prices and
+delivery terms are placeholders, and the public site says so on every page.
 
 **Live site:** https://habiba-stores.beacon.host
 **Portfolio:** https://ahmed-shady.beacon.host

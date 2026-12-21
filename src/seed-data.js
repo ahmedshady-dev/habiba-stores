@@ -25,7 +25,7 @@ export const categories = [
     name: 'الفوط',
     tagline: 'Egyptian cotton, woven to last',
     intro:
-      'Long-staple Egyptian cotton, woven in Mahalla and finished with a soft, dense pile. These are the towels that get softer with every wash.',
+      'Long-staple Egyptian cotton, woven and finished with a soft, dense pile. These are the towels that get softer with every wash.',
     image: 'photo-1617811449482-31093c8cee16',
   },
   {

@@ -620,6 +620,38 @@ button {
   top: 5px;
 }
 
+/* 5b. Demo banner ---------------------------------------------------------- */
+
+.demo-banner {
+  margin-top: 5rem;
+  background: var(--olive);
+  color: var(--cream);
+}
+
+.demo-banner p {
+  max-width: 80ch;
+  margin: 0 auto;
+  padding: 0.7rem clamp(1.25rem, 4vw, 2.5rem);
+  font-size: var(--step--1);
+  line-height: 1.45;
+  text-align: center;
+  color: var(--cream);
+}
+
+.demo-banner strong {
+  color: var(--sand);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.94em;
+}
+
+/* The banner takes the space the fixed header would have covered, so the
+   section right under it does not need the header clearance again. */
+.demo-banner + section {
+  padding-top: clamp(1.5rem, 3.5vw, 3rem);
+}
+
 /* 6. Hero ----------------------------------------------------------------- */
 
 .hero {

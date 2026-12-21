@@ -32,6 +32,13 @@ const ICONS = {
   ruler: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m3 15 12-12 6 6-12 12z"/><path d="M7 11h2M10 8h2M13 5h2"/></svg>',
 };
 
+function demoBanner() {
+  return `
+  <div class="demo-banner" role="note">
+    <p><strong>Demo site.</strong> Habiba Stores is a student portfolio project by Ahmed Shady, not a real shop. The products, the prices and the delivery terms are sample data, and no order is placed or delivered.</p>
+  </div>`;
+}
+
 function header(categories, active) {
   const links = categories
     .map(
@@ -118,13 +125,13 @@ function footer(categories, store) {
             <li>Flat ${money(store.shipping)} inside Egypt</li>
             <li>Free over ${money(store.freeShippingOver)}</li>
             <li>Curtains made to measure</li>
-            <li>14 days to change your mind</li>
+            <li>Sample terms, no real delivery</li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; ${new Date().getFullYear()} Habiba Stores &middot; a student portfolio project, orders are not processed.</p>
+        <p>&copy; ${new Date().getFullYear()} Habiba Stores &middot; a student portfolio project by Ahmed Shady, not a real shop: orders are not placed or processed.</p>
         <p>Site by <a href="${esc(store.portfolio)}" target="_blank" rel="noopener">Ahmed Shady</a></p>
       </div>
     </div>
@@ -157,6 +164,7 @@ export function layout({ title, description, content, categories, store, active 
 <body class="${esc(bodyClass)}">
   <a class="skip-link" href="#main">Skip to content</a>
   ${header(categories, active)}
+  ${demoBanner()}
 
   <main id="main">
 ${content}
@@ -226,11 +234,11 @@ function tile(category, index) {
 
 function marquee() {
   const items = [
-    'Egyptian cotton',
-    'Hand-knotted rugs',
-    'Made to measure curtains',
-    'Delivered across Egypt',
-    'Family run in Tanta',
+    'Seven categories',
+    'Twenty-eight sample pieces',
+    'Arabic product names',
+    'Prices are placeholders',
+    'Built with Express and SQLite',
   ];
   const run = `<span>${items.map((item) => `${esc(item)} <i></i>`).join(' ')}</span>`;
   return `
@@ -250,7 +258,7 @@ export function homePage({ categories, featured, store }) {
       <div class="hero-copy">
         <p class="eyebrow">Furniture &amp; home textiles &middot; Tanta</p>
         <h1>Home,<br><em>made warm.</em></h1>
-        <p class="lede">Cotton, linen and wool, chosen piece by piece and made to be lived on. Habiba Stores keeps the things a house actually uses, and keeps them for years.</p>
+        <p class="lede">Cotton, linen and wool, warm colour and rooms set up to be lived in. A sample storefront for a furniture and home-textiles shop in Tanta: a catalogue, a cart, and a database behind them.</p>
         <div class="hero-actions">
           <a class="btn" href="/shop.html"><span>Shop the collection</span></a>
           <a class="btn btn--ghost" href="/about.html"><span>Our story</span></a>
@@ -310,18 +318,18 @@ ${categories.map((category, i) => tile(category, i)).join('\n')}
         <div class="values">
           <div class="value" data-reveal>
             <span class="value-num">01</span>
-            <h3>Made to be used</h3>
-            <p>Every towel, sheet and cover in the shop is chosen to survive a wash cycle, not just a photograph. If it will not last five years, it does not go on the shelf.</p>
+            <h3>Seven categories, one catalogue</h3>
+            <p>Towels, bed sheets, cushions, curtains, sofas, rugs and table linen, with Arabic product names and English copy. Every piece has its own page with sizes, material notes and care notes.</p>
           </div>
           <div class="value" data-reveal style="--d:90ms">
             <span class="value-num">02</span>
-            <h3>Materials we can name</h3>
-            <p>Long-staple cotton from Mahalla, washed flax, wool knotted by hand. The material and the care instructions are written on every product page, in plain words.</p>
+            <h3>Prices are sample data</h3>
+            <p>The prices, the flat delivery fee and the free-delivery threshold are placeholder numbers written for this demo. Nothing is charged, nothing ships, and no order is fulfilled.</p>
           </div>
           <div class="value" data-reveal style="--d:180ms">
             <span class="value-num">03</span>
-            <h3>Delivered, then fitted</h3>
-            <p>Flat delivery across Egypt, and curtains cut to your window rather than to a standard drop. You measure once, we take it from there.</p>
+            <h3>A cart with a database behind it</h3>
+            <p>The cart posts to an Express API that prices the order from SQLite and checks stock. On this public static build it falls back to a preview kept in your browser.</p>
           </div>
         </div>
       </div>
@@ -334,32 +342,25 @@ ${categories.map((category, i) => tile(category, i)).join('\n')}
             <img src="/assets/img/hero-about.webp" alt="A window seat with linen cushions and sheer curtains" width="1500" height="1100" loading="lazy">
           </div>
           <div class="story-copy" data-reveal style="--d:120ms">
-            <p class="eyebrow">The store</p>
-            <h2>Started with towels. It kept going.</h2>
-            <p>Habiba Stores began with a single shelf of Egyptian cotton towels and a habit of buying well instead of often. The shop still works that way: a small range, chosen by hand, restocked when it runs out rather than when a season changes.</p>
-            <p>Today the range runs from bath linen to sitting rooms, and every piece is picked by the same person who will answer when you ask what size curtain your window needs.</p>
+            <p class="eyebrow">About this demo</p>
+            <h2>A storefront, built to be looked at.</h2>
+            <p>Habiba Stores is a made-up shop. The name, the manager credit and the seven Arabic category names are the facts the brief gave; the rest of the words on these pages are sample copy, written to show how a real storefront would read.</p>
+            <p>What is real is the build: pages generated from a SQLite catalogue, a cart that talks to an Express API, and photography from Unsplash standing in for product shots.</p>
             <div class="story-signature">
               <div>
                 <strong>${esc(store.manager)}</strong>
-                <span>Owner &amp; buyer, Habiba Stores</span>
+                <span>Manager, Habiba Stores</span>
               </div>
             </div>
             <div>
-              <a class="link-arrow" href="/about.html">Read the full story ${ICONS.arrow}</a>
+              <a class="link-arrow" href="/about.html">Read more about the demo ${ICONS.arrow}</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--tight">
-      <div class="wrap">
-        <div class="quote" data-reveal>
-          <blockquote>&ldquo;The best thing I can say about a towel is that you stop thinking about it.&rdquo;</blockquote>
-          <cite>${esc(store.manager)} &middot; Habiba Stores</cite>
-        </div>
-      </div>
-    </section>`;
+  `;
 
   return layout({
     title: 'Habiba Stores - furniture and home textiles in Tanta',
@@ -632,9 +633,9 @@ export function aboutPage({ categories, store }) {
           <nav class="crumbs" aria-label="Breadcrumb">
             <a href="/">Home</a> <span>/</span> <span>About</span>
           </nav>
-          <p class="eyebrow">The store</p>
-          <h1>A small shop that buys well.</h1>
-          <p class="lede">Habiba Stores sells furniture and home textiles from ${esc(store.city)}: a short list of pieces, chosen by hand, kept in stock, and delivered across Egypt.</p>
+          <p class="eyebrow">About this demo</p>
+          <h1>A small shop, built as a demo.</h1>
+          <p class="lede">Habiba Stores is a sample furniture and home-textiles storefront for ${esc(store.city)}: seven categories, twenty-eight pieces, and the copy that goes with them. It is a portfolio project, not a trading shop.</p>
         </div>
         <div class="page-hero__media">
           <img src="/assets/img/hero-about.webp" alt="A window seat with linen cushions and sheer curtains" width="1500" height="1100" fetchpriority="high">
@@ -646,13 +647,13 @@ export function aboutPage({ categories, store }) {
       <div class="wrap">
         <div class="story">
           <div class="story-copy" data-reveal>
-            <p class="eyebrow">How it started</p>
-            <h2>One shelf of towels, and a rule about buying.</h2>
-            <p>The store started with bath linen, because it is the thing every house needs and the thing most shops sell badly: thin, shiny, and finished with a hem that gives up in a month.</p>
-            <p>The rule from the beginning was simple. Buy less, buy the good version, and keep it in stock so a customer can come back for the fourth towel three years later and find the same one.</p>
-            <p>That rule grew the shop into bed linen, cushions, curtains, rugs and sitting rooms. The range is still small on purpose. Everything on the site is a piece ${esc(
+            <p class="eyebrow">What is real, and what is sample</p>
+            <h2>Three facts, and a lot of sample copy.</h2>
+            <p>The brief for this project gave three things: the store name, the manager's name, and the request for an English site with Arabic product names. Those are the only facts on the site.</p>
+            <p>Everything else is written to show the shape of a real store: category pages, product pages with sizes and care notes, a cart, and an order book behind it. The products, the prices and the delivery terms are sample data.</p>
+            <p>Nothing here is a quote from anyone, an offer, or a promise to sell or deliver. ${esc(
               store.manager
-            )} has chosen, priced, and would put in his own house.</p>
+            )} is the manager credited in the brief; the shop, its stock and its history are invented for the demo.</p>
           </div>
           <div class="story-media" data-reveal style="--d:120ms">
             <img src="/assets/img/categories/towels.webp" alt="Folded towels on the shelves at Habiba Stores" width="900" height="1125" loading="lazy">
@@ -666,22 +667,20 @@ export function aboutPage({ categories, store }) {
         <div class="values">
           <div class="value" data-reveal>
             <span class="value-num">01</span>
-            <h3>What we sell</h3>
-            <p>Towels, bed sheets, pillows and cushions, curtains, sofas and seating, rugs, and table linen. Seven categories, each on its own page, with the material and the care instructions written out.</p>
+            <h3>What the catalogue holds</h3>
+            <p>Towels, bed sheets, pillows and cushions, curtains, sofas and seating, rugs, and table linen. Seven categories, each on its own page, with material and care notes written out as sample copy.</p>
           </div>
           <div class="value" data-reveal style="--d:90ms">
             <span class="value-num">02</span>
-            <h3>How we deliver</h3>
-            <p>Flat ${money(store.shipping)} anywhere in Egypt, free over ${money(
+            <h3>Delivery terms are placeholders</h3>
+            <p>Flat ${money(store.shipping)} anywhere in Egypt and free over ${money(
               store.freeShippingOver
-            )}. Curtains are made to the measurements you send. Furniture is delivered assembled inside Tanta and flat-packed further out.</p>
+            )} are demo numbers, as are made-to-measure curtains and assembled furniture. No delivery is arranged and no order is taken.</p>
           </div>
           <div class="value" data-reveal style="--d:180ms">
             <span class="value-num">03</span>
-            <h3>Who runs it</h3>
-            <p>${esc(store.manager)} owns the store and does the buying. The shop is in ${esc(
-              store.city
-            )}, and the person who answers the phone is the person who chose the towel.</p>
+            <h3>Who is credited</h3>
+            <p>${esc(store.manager)} is the manager named in the brief. The shop itself, its stock and its history are sample copy, and the site is a student portfolio project.</p>
           </div>
         </div>
       </div>
@@ -734,7 +733,7 @@ export function cartPage({ categories, store }) {
           <a href="/">Home</a> <span>/</span> <span>Cart</span>
         </nav>
         <h1>Your cart</h1>
-        <p class="lede">Nothing is charged here: the checkout records the order in the store's database so it can be packed and delivered.</p>
+        <p class="lede">This is a demo checkout. No order is placed, nothing is charged and nothing is delivered: the form and the totals show how a cart would talk to the store's database.</p>
       </div>
     </section>
 
@@ -754,6 +753,7 @@ export function cartPage({ categories, store }) {
               <form class="checkout-form" data-checkout novalidate>
                 <p class="eyebrow">Delivery details</p>
                 <h2 style="font-size:var(--step-2);margin-bottom:1.25rem">Where is it going?</h2>
+                <p class="notice" style="margin-bottom:1.75rem"><strong>Demo checkout.</strong> Submitting this form places no order and takes no payment. The prices and the delivery fee are sample data.</p>
                 <div class="field-row">
                   <div class="field">
                     <label for="customer_name">Full name</label>
@@ -784,7 +784,7 @@ export function cartPage({ categories, store }) {
                 </div>
                 <p class="notice" data-demo-note hidden></p>
                 <button class="btn btn--block" type="submit" data-checkout-submit><span>Place the order</span></button>
-                <p class="summary-note">You pay on delivery. We call to confirm the address before anything is sent.</p>
+                <p class="summary-note">Nothing is charged and nothing is sent: this is a demo of a checkout, not a live order.</p>
               </form>
             </div>
 
@@ -798,8 +798,8 @@ export function cartPage({ categories, store }) {
           </div>
 
           <div class="order-confirm" data-order-confirm hidden>
-            <p class="eyebrow">Order placed</p>
-            <h2>Thank you. It is in the book.</h2>
+            <p class="eyebrow">Demo checkout</p>
+            <h2>Preview only. No order was placed.</h2>
             <p class="code" data-order-code>HS-000000</p>
             <p class="muted" data-order-message></p>
             <a class="btn btn--ghost" href="/shop.html"><span>Keep shopping</span></a>
